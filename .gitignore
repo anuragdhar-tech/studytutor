@@ -6,3 +6,4 @@ out/
 *.log
 .DS_Store
 stitch_studytutor_ai_learning_interface
+tsconfig.tsbuildinfo

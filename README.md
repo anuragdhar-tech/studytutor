@@ -84,7 +84,7 @@ Before you begin, you need accounts and API keys for:
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/yourusername/studytutor.git
+git clone https://github.com/anuragdhar-tech/studytutor.git
 cd studytutor
 npm install
 ```
