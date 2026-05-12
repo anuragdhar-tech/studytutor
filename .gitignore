@@ -1,0 +1,8 @@
+.env.local
+.env
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+stitch_studytutor_ai_learning_interface

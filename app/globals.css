@@ -1,0 +1,91 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:            #FAF9F5;
+  --bg-2:          #F4F4F0;
+  --bg-3:          #EFEEEA;
+  --border:        #C1C8CA;
+  --border-2:      #E8E2D2;
+  --text:          #1B1C1A;
+  --text-2:        #41484A;
+  --text-3:        #71787B;
+  --primary:       #002D37;
+  --primary-cont:  #1A434E;
+  --on-primary-cont: #88AFBC;
+  --secondary:     #7F5700;
+  --secondary-cont:#FDC66B;
+  --amber-bg:      rgba(253, 198, 107, 0.15);
+  --amber-border:  rgba(127, 87, 0, 0.2);
+  --green:         #2E7D32;
+  --green-bg:      #E8F5E9;
+  --red:           #93000A;
+  --red-bg:        #FFDAD6;
+  --radius:        8px;
+  --radius-lg:     12px;
+  --shadow-teal:   0 4px 24px rgba(26, 67, 78, 0.04);
+}
+
+html, body { height: 100%; background: var(--bg); color: var(--text); }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #C1C8CA; border-radius: 4px; }
+
+/* Material Symbols helper */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+  display: inline-block;
+  user-select: none;
+}
+
+/* Prose in message bubbles */
+.prose { font-family: 'Inter', sans-serif; color: var(--text); }
+.prose h1, .prose h2, .prose h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+  font-weight: 600;
+  margin: 1rem 0 0.4rem;
+}
+.prose h1 { font-size: 1.15rem; }
+.prose h2 { font-size: 1.05rem; }
+.prose h3 { font-size: 0.95rem; }
+.prose p  { margin-bottom: 0.7rem; line-height: 1.7; }
+.prose ul, .prose ol { padding-left: 1.4rem; margin-bottom: 0.7rem; }
+.prose li { margin-bottom: 0.25rem; }
+.prose code {
+  background: var(--bg-3);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  font-family: "SF Mono", Menlo, monospace;
+  color: var(--primary-cont);
+}
+.prose pre  {
+  background: var(--bg-3);
+  border: 1px solid var(--border-2);
+  padding: 1rem;
+  border-radius: var(--radius);
+  overflow-x: auto;
+  margin-bottom: 0.8rem;
+}
+.prose pre code { background: none; padding: 0; }
+.prose strong { color: var(--text); font-weight: 600; }
+.prose blockquote {
+  border-left: 3px solid var(--secondary-cont);
+  padding-left: 1rem;
+  color: var(--text-2);
+  margin: 0.5rem 0;
+  font-style: italic;
+}
+.prose table { width: 100%; border-collapse: collapse; margin-bottom: 0.8rem; font-size: 0.9em; }
+.prose th, .prose td { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
+.prose th { background: var(--bg-2); font-weight: 600; color: var(--text); }
